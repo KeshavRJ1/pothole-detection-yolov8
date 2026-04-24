@@ -1,0 +1,10 @@
+runs/
+dataset/
+__pycache__/
+.venv/
+venv/
+*.pt
+*.csv
+*.json
+*.mp4
+*.avi
